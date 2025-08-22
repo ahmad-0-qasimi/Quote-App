@@ -1,0 +1,200 @@
+/*===== Global =====*/
+:root {
+  --main-font: "Ysabeau Office", sans-serif;
+  --heading-font: "Diphylleia", serif;
+
+  --bg: #e0e0e0;
+  --shadow-light: #ffffff;
+  --shadow-dark: #b3b3b3;
+  --text-color: #4f0b4f;
+
+  --quote-bg: #fbf4ff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--main-font);
+  background: repeating-linear-gradient(
+    45deg,
+    #ffffff,
+    #ffffff 20px,
+    #f9f9f9 20px,
+    #f9f9f9 40px,
+  );
+  background-image: radial-gradient(#e0e0e0 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-color: #ffffff;
+  color: var(--text-color);
+  letter-spacing: 0.8px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/*===== Typography =====*/
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  letter-spacing: 1px;
+  color: var(--text-color);
+}
+
+h1 {
+  font-size: 40px;
+  color: #693372bf;
+  text-shadow: -2px 1px 0px #80008030;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+h1::first-letter {
+  font-size: 63px;
+  padding-right: 5px;
+  color: #4f0b4f8f;
+  font-weight: 500;
+}
+
+/*===== Selection =====*/
+::selection {
+  background-color: #693372bf;
+  color: #fff;
+}
+
+/*===== Centered Neumorphic Quote Box =====*/
+.card {
+  background: var(--quote-bg);
+  border-radius: 25px;
+  box-shadow: 9px 9px 20px var(--shadow-dark),
+              -9px -9px 20px var(--shadow-light);
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 550px;
+  min-height: 250px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+/*===== Neumorphic Button =====*/
+.btn-main {
+  background: var(--quote-bg);
+  border-radius: 50px;
+  border: none;
+  color: var(--text-color);
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 12px 30px;
+  margin-top: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 6px 6px 12px var(--shadow-dark),
+              -6px -6px 12px var(--shadow-light);
+  transition: all 0.3s ease;
+}
+
+.btn-main:hover {
+  box-shadow: inset 4px 4px 10px var(--shadow-dark),
+              inset -4px -4px 10px var(--shadow-light);
+  background-color: #e5d6f1;
+  color: #693372;
+}
+
+/*===== Name Tag =====*/
+.name-tag {
+  padding: 15px 30px;
+  font-size: 10px;
+  color: var(--text-color);
+  font-family: var(--heading-font);
+  
+}
+
+/*===== Input & Textarea =====*/
+input,
+textarea {
+  background: var(--quote-bg);
+  border: none;
+  border-radius: 12px;
+  box-shadow: inset 4px 4px 8px var(--shadow-dark),
+              inset -4px -4px 8px var(--shadow-light);
+  padding: 12px;
+  font-family: var(--main-font);
+  color: var(--text-color);
+  width: 100%;
+  margin-top: 15px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  box-shadow: inset 2px 2px 6px var(--shadow-dark),
+              inset -2px -2px 6px var(--shadow-light);
+}
+
+/*===== Small Typography =====*/
+h4 {
+  color: #8d648ede;
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+#quote {
+  color: #4f0b4fc4;
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+#author {
+  color: #8d648ede;
+  margin-top: 10px;
+  font-size: 0.9em;
+}
+
+i {
+  color: #4f0b4f8f;
+  font-size: 22px;
+  padding-block: 15px;
+}
+
+/*===== Responsive =====*/
+@media screen and (max-width: 500px) {
+  h1 {
+    font-size: 20px;
+  }
+
+  h1::first-letter {
+    font-size: 35px;
+  }
+
+  .neu-box {
+    padding: 25px 20px;
+    min-height: 200px;
+  }
+
+  .btn-main {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+
+  #quote {
+    font-size: 16px;
+  }
+
+  #author {
+    font-size: 13px;
+  }
+
+  i {
+    font-size: 18px;
+  }
+}
